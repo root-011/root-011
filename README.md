@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm a slow learner who wants to be a fast learner. 😉
 <!--
 **root-011/root-011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
